@@ -1,0 +1,641 @@
+{
+  "skill_version": "3.0-colab-a100-certified",
+  "gpu_hardware": "NVIDIA A100-SXM4-40GB",
+  "compute_units_used": 11.63,
+  "backbones": [
+    "OpenCLIP ViT-L-14 (laion2b_s32b_b82k)",
+    "DINOv2-Large (vit_large_patch14_dinov2.lvd142m)",
+    "Qwen/Qwen2.5-VL-7B-Instruct (bfloat16)"
+  ],
+  "probe_cv_roc_auc": 1.0,
+  "corpus_n": 1578,
+  "total_blind_papers_verified": 72,
+  "canonical_modules_count": 53,
+  "stage_summary_baseline": {
+    "negative": {
+      "n": 45,
+      "mean_auth_prob": 0.012,
+      "mean_clip_margin": -0.0173,
+      "mean_dino_sim": 0.434,
+      "mean_joint_sim": 0.4804,
+      "mean_venue_sim": 0.4804
+    },
+    "r1_r3": {
+      "n": 6,
+      "mean_auth_prob": 0.9927,
+      "mean_clip_margin": 0.1497,
+      "mean_dino_sim": 0.7527,
+      "mean_joint_sim": 0.7448,
+      "mean_venue_sim": 0.7464
+    },
+    "epochs_a_e": {
+      "n": 15,
+      "mean_auth_prob": 0.9694,
+      "mean_clip_margin": 0.1361,
+      "mean_dino_sim": 0.6873,
+      "mean_joint_sim": 0.6945,
+      "mean_venue_sim": 0.7231
+    },
+    "epochs_f_g_maxfill": {
+      "n": 6,
+      "mean_auth_prob": 0.9803,
+      "mean_clip_margin": 0.1276,
+      "mean_dino_sim": 0.6677,
+      "mean_joint_sim": 0.6287,
+      "mean_venue_sim": 0.668
+    },
+    "epochs_h_q_marathon": {
+      "n": 30,
+      "mean_auth_prob": 0.9679,
+      "mean_clip_margin": 0.1259,
+      "mean_dino_sim": 0.6451,
+      "mean_joint_sim": 0.6422,
+      "mean_venue_sim": 0.6573
+    },
+    "real_corpus": {
+      "n": 1578,
+      "mean_auth_prob": 0.988,
+      "mean_clip_margin": 0.1104,
+      "mean_dino_sim": 0.6081,
+      "mean_joint_sim": 0.676,
+      "mean_venue_sim": 0.7015
+    }
+  },
+  "epochs_r_u_summary": {
+    "n": 12,
+    "mean_ours_linter": 96.17,
+    "mean_orig_linter": 94.75,
+    "pass_rate": "12/12",
+    "mean_auth_prob": 0.99403,
+    "mean_clip_margin": 0.12999,
+    "mean_dino_sim": 0.76109,
+    "mean_venue_sim": 0.683,
+    "mean_compare_fidelity_10": 8.17
+  },
+  "epoch_r_v1_vs_v2_ablation": {
+    "r_v1_mean_auth_prob": 0.98187,
+    "r_v2_mean_auth_prob": 0.99748,
+    "r_v1_mean_dino_sim": 0.63878,
+    "r_v2_mean_dino_sim": 0.8106,
+    "r_v1_mean_venue_sim": 0.60386,
+    "r_v2_mean_venue_sim": 0.77006,
+    "r_v1_per_case": [
+      {
+        "auth_prob": 0.97533,
+        "clip_margin": 0.15991,
+        "dino_global_sim": 0.60476,
+        "joint_global_sim": 0.60155,
+        "venue_centroid_sim": 0.57047,
+        "nn_real_id": "ieee_chip_inst__2504.11421__f3_1",
+        "nn_real_bucket": "ieee_chip_inst",
+        "nn_real_sim": 0.647,
+        "pca_x": 0.1272,
+        "pca_y": 0.1947
+      },
+      {
+        "auth_prob": 0.98308,
+        "clip_margin": 0.18042,
+        "dino_global_sim": 0.66362,
+        "joint_global_sim": 0.64682,
+        "venue_centroid_sim": 0.64268,
+        "nn_real_id": "ieee_chip_inst__2504.11421__f3_1",
+        "nn_real_bucket": "ieee_chip_inst",
+        "nn_real_sim": 0.652,
+        "pca_x": -0.0189,
+        "pca_y": 0.1535
+      },
+      {
+        "auth_prob": 0.9872,
+        "clip_margin": 0.15234,
+        "dino_global_sim": 0.64795,
+        "joint_global_sim": 0.62009,
+        "venue_centroid_sim": 0.59844,
+        "nn_real_id": "nature_photonics__s41566-021-00761-7__f5_5",
+        "nn_real_bucket": "nature_photonics",
+        "nn_real_sim": 0.6224,
+        "pca_x": -0.0089,
+        "pca_y": 0.1827
+      }
+    ],
+    "r_v2_per_case": [
+      {
+        "auth_prob": 0.99744,
+        "clip_margin": 0.13318,
+        "dino_global_sim": 0.82978,
+        "joint_global_sim": 0.76079,
+        "venue_centroid_sim": 0.77971,
+        "nn_real_id": "science__2403.01057__f1_1",
+        "nn_real_bucket": "science",
+        "nn_real_sim": 0.7675,
+        "pca_x": -0.168,
+        "pca_y": -0.0605
+      },
+      {
+        "auth_prob": 0.99732,
+        "clip_margin": 0.13208,
+        "dino_global_sim": 0.80533,
+        "joint_global_sim": 0.74163,
+        "venue_centroid_sim": 0.76121,
+        "nn_real_id": "nature_electronics__s41928-021-00670-1__f2_2",
+        "nn_real_bucket": "nature_electronics",
+        "nn_real_sim": 0.7569,
+        "pca_x": -0.1851,
+        "pca_y": 0.0017
+      },
+      {
+        "auth_prob": 0.99767,
+        "clip_margin": 0.13403,
+        "dino_global_sim": 0.79668,
+        "joint_global_sim": 0.75425,
+        "venue_centroid_sim": 0.76925,
+        "nn_real_id": "nature_photonics__s41566-021-00761-7__f3_3",
+        "nn_real_bucket": "nature_photonics",
+        "nn_real_sim": 0.7895,
+        "pca_x": -0.2355,
+        "pca_y": 0.0071
+      }
+    ]
+  },
+  "epochs_r_u_cases": [
+    {
+      "code": "R1",
+      "epoch": "epoch_r_colab_chip_phot",
+      "key": "r1_photonic_synapse",
+      "venue": "Nature Photonics",
+      "short_title": "Photonic Synapses (MZI/MRR/GST)",
+      "ours_linter": 94.0,
+      "orig_linter": 100.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.99744,
+        "clip_margin": 0.13318,
+        "dino_global_sim": 0.82978,
+        "joint_global_sim": 0.76079,
+        "venue_centroid_sim": 0.77971,
+        "nn_real_id": "science__2403.01057__f1_1",
+        "nn_real_bucket": "science",
+        "nn_real_sim": 0.7675,
+        "pca_x": -0.168,
+        "pca_y": -0.0605
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 8,
+        "typography_legibility": 7,
+        "publishability_10": 8,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between labels and diagrams"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all labels and text to ensure readability.",
+          "Ensure that labels do not overlap with the diagrams."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8.5
+    },
+    {
+      "code": "R2",
+      "epoch": "epoch_r_colab_chip_phot",
+      "key": "r2_2d_fet_ic",
+      "venue": "Nature Electronics",
+      "short_title": "2D Monolayer FET VLSI",
+      "ours_linter": 100.0,
+      "orig_linter": 100.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.99732,
+        "clip_margin": 0.13208,
+        "dino_global_sim": 0.80533,
+        "joint_global_sim": 0.74163,
+        "venue_centroid_sim": 0.76121,
+        "nn_real_id": "nature_electronics__s41928-021-00670-1__f2_2",
+        "nn_real_bucket": "nature_electronics",
+        "nn_real_sim": 0.7569,
+        "pca_x": -0.1851,
+        "pca_y": 0.0017
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 3,
+        "layout_interleaving": 4,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text in some sections"
+        ],
+        "actionable_fixes": [
+          "Increase font size for all labels and text to ensure readability.",
+          "Ensure there is sufficient spacing between text and graphics to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8
+    },
+    {
+      "code": "R3",
+      "epoch": "epoch_r_colab_chip_phot",
+      "key": "r3_si3n4_hz_laser",
+      "venue": "Nature Photonics",
+      "short_title": "CMOS Ultra-High-Q Si3N4 Hz-Laser",
+      "ours_linter": 94.0,
+      "orig_linter": 86.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "WARN",
+      "neural": {
+        "auth_prob": 0.99767,
+        "clip_margin": 0.13403,
+        "dino_global_sim": 0.79668,
+        "joint_global_sim": 0.75425,
+        "venue_centroid_sim": 0.76925,
+        "nn_real_id": "nature_photonics__s41566-021-00761-7__f3_3",
+        "nn_real_bucket": "nature_photonics",
+        "nn_real_sim": 0.7895,
+        "pca_x": -0.2355,
+        "pca_y": 0.0071
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 8,
+        "domain_craftsmanship": 9,
+        "typography_legibility": 7,
+        "publishability_10": 8,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text in some sections"
+        ],
+        "actionable_fixes": [
+          "Increase font size for all labels and text to ensure readability.",
+          "Ensure there is sufficient spacing between text and graphics to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8
+    },
+    {
+      "code": "S1",
+      "epoch": "epoch_s_colab_arch_llm",
+      "key": "s1_diver_autonomy",
+      "venue": "IEEE TPAMI",
+      "short_title": "DIVER Reinforced Diffusion Driving",
+      "ours_linter": 100.0,
+      "orig_linter": 94.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.99015,
+        "clip_margin": 0.13477,
+        "dino_global_sim": 0.70949,
+        "joint_global_sim": 0.66318,
+        "venue_centroid_sim": 0.63884,
+        "nn_real_id": "nature_photonics__s41566-024-01403-4__f2_2",
+        "nn_real_bucket": "nature_photonics",
+        "nn_real_sim": 0.6814,
+        "pca_x": -0.053,
+        "pca_y": 0.1977
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 4,
+        "typography_legibility": 5,
+        "publishability_10": 7,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text",
+          "Overlapping text"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all text elements for better legibility.",
+          "Ensure all text is non-overlapping and clearly separated."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8.5
+    },
+    {
+      "code": "S2",
+      "epoch": "epoch_s_colab_arch_llm",
+      "key": "s2_mnemodyn_fmri",
+      "venue": "ICLR",
+      "short_title": "MnemoDyn 40K rs-fMRI Dynamics",
+      "ours_linter": 94.0,
+      "orig_linter": 96.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.99741,
+        "clip_margin": 0.12524,
+        "dino_global_sim": 0.81371,
+        "joint_global_sim": 0.71079,
+        "venue_centroid_sim": 0.65564,
+        "nn_real_id": "microsystems_nanoeng__s41378-021-00318-2__f3_4",
+        "nn_real_bucket": "microsystems_nanoeng",
+        "nn_real_sim": 0.7515,
+        "pca_x": -0.2065,
+        "pca_y": 0.0427
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between panels"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all text elements for better legibility.",
+          "Ensure there is sufficient spacing between text and graphical elements to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8.5
+    },
+    {
+      "code": "S3",
+      "epoch": "epoch_s_colab_arch_llm",
+      "key": "s3_fedgraph_llm",
+      "venue": "ICLR",
+      "short_title": "FedGraph Federated LLM Defense",
+      "ours_linter": 100.0,
+      "orig_linter": 82.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "WARN",
+      "neural": {
+        "auth_prob": 0.99654,
+        "clip_margin": 0.1178,
+        "dino_global_sim": 0.72221,
+        "joint_global_sim": 0.62693,
+        "venue_centroid_sim": 0.62044,
+        "nn_real_id": "nature_main__s41586-023-06734-w__f3_3",
+        "nn_real_bucket": "nature_main",
+        "nn_real_sim": 0.6563,
+        "pca_x": -0.0471,
+        "pca_y": 0.1477
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between labels and axes"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all labels and text to ensure readability.",
+          "Ensure there is enough space between labels and axes to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8.5
+    },
+    {
+      "code": "T1",
+      "epoch": "epoch_t_colab_quantum_mat",
+      "key": "t1_gnome_materials",
+      "venue": "Nature",
+      "short_title": "GNoME Materials Discovery",
+      "ours_linter": 94.0,
+      "orig_linter": 94.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.99725,
+        "clip_margin": 0.17163,
+        "dino_global_sim": 0.7858,
+        "joint_global_sim": 0.68923,
+        "venue_centroid_sim": 0.70687,
+        "nn_real_id": "nature_main__s41586-023-06734-w__f3_3",
+        "nn_real_bucket": "nature_main",
+        "nn_real_sim": 0.7259,
+        "pca_x": -0.1134,
+        "pca_y": 0.132
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 8,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between boxes"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all text elements for better readability.",
+          "Ensure there is sufficient spacing between text and boxes to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8
+    },
+    {
+      "code": "T2",
+      "epoch": "epoch_t_colab_quantum_mat",
+      "key": "t2_atom_array_qec",
+      "venue": "Nature",
+      "short_title": "Reconfigurable Atom-Array QPU",
+      "ours_linter": 94.0,
+      "orig_linter": 96.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.98705,
+        "clip_margin": 0.13867,
+        "dino_global_sim": 0.69439,
+        "joint_global_sim": 0.63911,
+        "venue_centroid_sim": 0.63644,
+        "nn_real_id": "ieee_chip_inst__2512.00038__f4_4",
+        "nn_real_bucket": "ieee_chip_inst",
+        "nn_real_sim": 0.6977,
+        "pca_x": 0.0937,
+        "pca_y": 0.1661
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 8,
+        "typography_legibility": 7,
+        "publishability_10": 8,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between zones"
+        ],
+        "actionable_fixes": [
+          "Increase font size for all labels and text to ensure readability.",
+          "Ensure there is sufficient spacing between zones to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8.5
+    },
+    {
+      "code": "T3",
+      "epoch": "epoch_t_colab_quantum_mat",
+      "key": "t3_altermag_ruo2",
+      "venue": "Nature Electronics",
+      "short_title": "Altermagnetic RuO2 AHE",
+      "ours_linter": 94.0,
+      "orig_linter": 100.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.9984,
+        "clip_margin": 0.12476,
+        "dino_global_sim": 0.71305,
+        "joint_global_sim": 0.66683,
+        "venue_centroid_sim": 0.68072,
+        "nn_real_id": "science__2509.00041__f1_1",
+        "nn_real_bucket": "science",
+        "nn_real_sim": 0.6736,
+        "pca_x": -0.0867,
+        "pca_y": -0.019
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 3,
+        "layout_interleaving": 4,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text",
+          "Overlapping text"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all text elements for better legibility.",
+          "Ensure all text is non-overlapping and clearly separated."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8
+    },
+    {
+      "code": "U1",
+      "epoch": "epoch_u_colab_finale_72",
+      "key": "u1_medpalm_clinical",
+      "venue": "Nature",
+      "short_title": "Med-PaLM Clinical Knowledge",
+      "ours_linter": 94.0,
+      "orig_linter": 100.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.98794,
+        "clip_margin": 0.15698,
+        "dino_global_sim": 0.73197,
+        "joint_global_sim": 0.62471,
+        "venue_centroid_sim": 0.6451,
+        "nn_real_id": "nature_main__s41586-022-04992-8__f1_1",
+        "nn_real_bucket": "nature_main",
+        "nn_real_sim": 0.6759,
+        "pca_x": -0.0738,
+        "pca_y": 0.2581
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between boxes"
+        ],
+        "actionable_fixes": [
+          "Increase font size for all text elements to ensure readability.",
+          "Adjust spacing and alignment of text to prevent overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8
+    },
+    {
+      "code": "U2",
+      "epoch": "epoch_u_colab_finale_72",
+      "key": "u2_agent_evolution",
+      "venue": "IEEE TPAMI",
+      "short_title": "AI Agent Autonomy Evolution",
+      "ours_linter": 96.0,
+      "orig_linter": 94.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.98671,
+        "clip_margin": 0.0968,
+        "dino_global_sim": 0.74087,
+        "joint_global_sim": 0.65719,
+        "venue_centroid_sim": 0.63593,
+        "nn_real_id": "iclr__2608.27578__f2_2",
+        "nn_real_bucket": "iclr",
+        "nn_real_sim": 0.6669,
+        "pca_x": -0.094,
+        "pca_y": 0.2494
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 7,
+        "typography_legibility": 8,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text",
+          "Overlapping text"
+        ],
+        "actionable_fixes": [
+          "Increase font size for all text elements to ensure readability.",
+          "Ensure all text is non-overlapping and properly aligned."
+        ]
+      },
+      "vlm_compare_fidelity_10": 8.5
+    },
+    {
+      "code": "U3",
+      "epoch": "epoch_u_colab_finale_72",
+      "key": "u3_imu_bias_vio",
+      "venue": "IEEE Chip/Inst",
+      "short_title": "IPNet Plug-and-Play IMU Bias VIO",
+      "ours_linter": 100.0,
+      "orig_linter": 95.0,
+      "ours_verdict": "PASS",
+      "orig_verdict": "PASS",
+      "neural": {
+        "auth_prob": 0.99452,
+        "clip_margin": 0.09399,
+        "dino_global_sim": 0.78978,
+        "joint_global_sim": 0.68811,
+        "venue_centroid_sim": 0.66589,
+        "nn_real_id": "iclr__2608.27578__f2_2",
+        "nn_real_bucket": "iclr",
+        "nn_real_sim": 0.735,
+        "pca_x": -0.1827,
+        "pca_y": 0.1489
+      },
+      "vlm_blind": {
+        "zero_ai_slop": 2,
+        "layout_interleaving": 3,
+        "domain_craftsmanship": 8,
+        "typography_legibility": 7,
+        "publishability_10": 6,
+        "verdict": "REVISE",
+        "critical_flaws": [
+          "Tiny unreadable text in some labels",
+          "Overlapping text between labels and boxes"
+        ],
+        "actionable_fixes": [
+          "Increase font size of all labels and text to ensure readability.",
+          "Ensure there is sufficient spacing between labels and boxes to avoid overlap."
+        ]
+      },
+      "vlm_compare_fidelity_10": 7
+    }
+  ]
+}

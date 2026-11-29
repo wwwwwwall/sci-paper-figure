@@ -1,0 +1,546 @@
+{
+  "empirical_kmeans_centroids_N1590": {
+    "overall": [
+      {
+        "hex": "#e4bda6",
+        "share_pct": 19.5
+      },
+      {
+        "hex": "#9dbad8",
+        "share_pct": 18.3
+      },
+      {
+        "hex": "#5a91ab",
+        "share_pct": 15.3
+      },
+      {
+        "hex": "#c89a5b",
+        "share_pct": 15.2
+      },
+      {
+        "hex": "#6a4041",
+        "share_pct": 9.5
+      },
+      {
+        "hex": "#d24839",
+        "share_pct": 8.5
+      },
+      {
+        "hex": "#306f46",
+        "share_pct": 7.1
+      },
+      {
+        "hex": "#2f4bbd",
+        "share_pct": 6.7
+      }
+    ],
+    "fig1_only": [
+      {
+        "hex": "#9bbdd4",
+        "share_pct": 20.0
+      },
+      {
+        "hex": "#e3bda2",
+        "share_pct": 19.5
+      },
+      {
+        "hex": "#4f8aa8",
+        "share_pct": 15.3
+      },
+      {
+        "hex": "#da9156",
+        "share_pct": 12.6
+      },
+      {
+        "hex": "#444447",
+        "share_pct": 12.3
+      },
+      {
+        "hex": "#88875a",
+        "share_pct": 9.8
+      },
+      {
+        "hex": "#bd382f",
+        "share_pct": 7.0
+      },
+      {
+        "hex": "#4651d9",
+        "share_pct": 3.4
+      }
+    ],
+    "data_only": [
+      {
+        "hex": "#e6c0ab",
+        "share_pct": 18.0
+      },
+      {
+        "hex": "#9cbad5",
+        "share_pct": 17.7
+      },
+      {
+        "hex": "#d99e64",
+        "share_pct": 13.5
+      },
+      {
+        "hex": "#5889c7",
+        "share_pct": 12.2
+      },
+      {
+        "hex": "#798262",
+        "share_pct": 10.8
+      },
+      {
+        "hex": "#ce4a32",
+        "share_pct": 9.8
+      },
+      {
+        "hex": "#2e599e",
+        "share_pct": 9.4
+      },
+      {
+        "hex": "#403e3a",
+        "share_pct": 8.7
+      }
+    ],
+    "by_venue": {
+      "iclr": [
+        {
+          "hex": "#90afc6",
+          "share_pct": 17.4
+        },
+        {
+          "hex": "#e7c2a7",
+          "share_pct": 17.0
+        },
+        {
+          "hex": "#467ab3",
+          "share_pct": 14.8
+        },
+        {
+          "hex": "#d9a55e",
+          "share_pct": 12.6
+        },
+        {
+          "hex": "#524246",
+          "share_pct": 11.5
+        },
+        {
+          "hex": "#d15946",
+          "share_pct": 11.2
+        },
+        {
+          "hex": "#afd1e2",
+          "share_pct": 7.8
+        },
+        {
+          "hex": "#4e9d58",
+          "share_pct": 7.7
+        }
+      ],
+      "ieee_chip_inst": [
+        {
+          "hex": "#9dbdd9",
+          "share_pct": 19.0
+        },
+        {
+          "hex": "#e8c6a8",
+          "share_pct": 19.0
+        },
+        {
+          "hex": "#be917b",
+          "share_pct": 15.7
+        },
+        {
+          "hex": "#4c80c1",
+          "share_pct": 12.8
+        },
+        {
+          "hex": "#50494c",
+          "share_pct": 10.7
+        },
+        {
+          "hex": "#3f7f74",
+          "share_pct": 8.9
+        },
+        {
+          "hex": "#dd9730",
+          "share_pct": 7.3
+        },
+        {
+          "hex": "#c73530",
+          "share_pct": 6.6
+        }
+      ],
+      "ieee_tpami": [
+        {
+          "hex": "#90b8d4",
+          "share_pct": 17.6
+        },
+        {
+          "hex": "#e5ceb2",
+          "share_pct": 17.1
+        },
+        {
+          "hex": "#c39c81",
+          "share_pct": 14.9
+        },
+        {
+          "hex": "#427bb5",
+          "share_pct": 13.5
+        },
+        {
+          "hex": "#334858",
+          "share_pct": 10.4
+        },
+        {
+          "hex": "#d27038",
+          "share_pct": 10.0
+        },
+        {
+          "hex": "#7c523b",
+          "share_pct": 9.3
+        },
+        {
+          "hex": "#6ea45d",
+          "share_pct": 7.3
+        }
+      ],
+      "microsystems_nanoeng": [
+        {
+          "hex": "#92b5d3",
+          "share_pct": 19.0
+        },
+        {
+          "hex": "#e5b7a3",
+          "share_pct": 17.9
+        },
+        {
+          "hex": "#c99654",
+          "share_pct": 16.2
+        },
+        {
+          "hex": "#4482a7",
+          "share_pct": 15.8
+        },
+        {
+          "hex": "#724f3e",
+          "share_pct": 12.4
+        },
+        {
+          "hex": "#d94027",
+          "share_pct": 8.5
+        },
+        {
+          "hex": "#244b26",
+          "share_pct": 6.8
+        },
+        {
+          "hex": "#133bdc",
+          "share_pct": 3.6
+        }
+      ],
+      "nature_electronics": [
+        {
+          "hex": "#93bdd5",
+          "share_pct": 20.5
+        },
+        {
+          "hex": "#e7c298",
+          "share_pct": 18.3
+        },
+        {
+          "hex": "#b08c5d",
+          "share_pct": 14.7
+        },
+        {
+          "hex": "#406e77",
+          "share_pct": 13.0
+        },
+        {
+          "hex": "#4674cc",
+          "share_pct": 12.4
+        },
+        {
+          "hex": "#e55c32",
+          "share_pct": 7.8
+        },
+        {
+          "hex": "#653c35",
+          "share_pct": 7.6
+        },
+        {
+          "hex": "#cd92ac",
+          "share_pct": 5.5
+        }
+      ],
+      "nature_main": [
+        {
+          "hex": "#7ba1c1",
+          "share_pct": 18.2
+        },
+        {
+          "hex": "#ebc7aa",
+          "share_pct": 13.9
+        },
+        {
+          "hex": "#3b6da1",
+          "share_pct": 13.8
+        },
+        {
+          "hex": "#b4c3da",
+          "share_pct": 13.0
+        },
+        {
+          "hex": "#d69286",
+          "share_pct": 12.2
+        },
+        {
+          "hex": "#52504d",
+          "share_pct": 11.6
+        },
+        {
+          "hex": "#ce3d3a",
+          "share_pct": 11.1
+        },
+        {
+          "hex": "#cfa23d",
+          "share_pct": 6.2
+        }
+      ],
+      "nature_nanotech": [
+        {
+          "hex": "#e4b39a",
+          "share_pct": 22.3
+        },
+        {
+          "hex": "#a5b4e3",
+          "share_pct": 18.0
+        },
+        {
+          "hex": "#c85546",
+          "share_pct": 15.6
+        },
+        {
+          "hex": "#424428",
+          "share_pct": 13.6
+        },
+        {
+          "hex": "#5b85ac",
+          "share_pct": 12.3
+        },
+        {
+          "hex": "#3f45ce",
+          "share_pct": 8.3
+        },
+        {
+          "hex": "#70d463",
+          "share_pct": 4.9
+        },
+        {
+          "hex": "#dbab2c",
+          "share_pct": 4.9
+        }
+      ],
+      "nature_photonics": [
+        {
+          "hex": "#95b4d1",
+          "share_pct": 21.2
+        },
+        {
+          "hex": "#e3bcae",
+          "share_pct": 19.2
+        },
+        {
+          "hex": "#d29168",
+          "share_pct": 15.9
+        },
+        {
+          "hex": "#4c5ba7",
+          "share_pct": 10.5
+        },
+        {
+          "hex": "#583c3d",
+          "share_pct": 10.1
+        },
+        {
+          "hex": "#489a40",
+          "share_pct": 9.1
+        },
+        {
+          "hex": "#d2463a",
+          "share_pct": 8.3
+        },
+        {
+          "hex": "#329ac9",
+          "share_pct": 5.8
+        }
+      ],
+      "science": [
+        {
+          "hex": "#eabda7",
+          "share_pct": 20.6
+        },
+        {
+          "hex": "#4c76bd",
+          "share_pct": 17.6
+        },
+        {
+          "hex": "#99b6dd",
+          "share_pct": 17.0
+        },
+        {
+          "hex": "#dc8e63",
+          "share_pct": 12.8
+        },
+        {
+          "hex": "#b3523f",
+          "share_pct": 11.4
+        },
+        {
+          "hex": "#402c60",
+          "share_pct": 9.6
+        },
+        {
+          "hex": "#75c764",
+          "share_pct": 5.6
+        },
+        {
+          "hex": "#426a50",
+          "share_pct": 5.2
+        }
+      ],
+      "science_advances": [
+        {
+          "hex": "#9dbddd",
+          "share_pct": 19.1
+        },
+        {
+          "hex": "#5294b7",
+          "share_pct": 17.0
+        },
+        {
+          "hex": "#a83e38",
+          "share_pct": 13.9
+        },
+        {
+          "hex": "#db988f",
+          "share_pct": 11.4
+        },
+        {
+          "hex": "#bfa23e",
+          "share_pct": 10.7
+        },
+        {
+          "hex": "#e1cca9",
+          "share_pct": 10.3
+        },
+        {
+          "hex": "#3f4753",
+          "share_pct": 10.3
+        },
+        {
+          "hex": "#3343bc",
+          "share_pct": 7.3
+        }
+      ]
+    }
+  },
+  "curated_working_palettes": {
+    "nature_electronics_hw": {
+      "description": "Calibrated to Nature & Nature Electronics (N=380): steel blue + mineral vermilion + petrol teal + antique copper + muted plum + structural slate.",
+      "hero_primary": "#2B5B84",
+      "hero_accent": "#C84B31",
+      "series": [
+        "#2B5B84",
+        "#C84B31",
+        "#2A8C82",
+        "#C48A32",
+        "#6D597A",
+        "#5C6B73",
+        "#7EA172"
+      ],
+      "fills_soft": {
+        "blue": "#EDF4F9",
+        "sand": "#F9F1E7",
+        "teal": "#EDF6F5",
+        "rose": "#FAEEEB",
+        "slate": "#F2F4F7"
+      },
+      "cleanroom_materials": {
+        "si_substrate": "#CBD5E1",
+        "sio2_dielectric": "#DCE9F3",
+        "metal_cu_au": "#E3BE86",
+        "active_channel": "#C96A50",
+        "gate_electrode": "#5E548E",
+        "passivation": "#E6ECEB"
+      }
+    },
+    "science_mineral": {
+      "description": "Calibrated to Science & Science Advances (N=270): Prussian blue + crimson-ochre + verdigris + warm sand + dusk indigo.",
+      "hero_primary": "#1F4E79",
+      "hero_accent": "#B83A2D",
+      "series": [
+        "#1F4E79",
+        "#B83A2D",
+        "#2F7D6D",
+        "#C48B28",
+        "#5B4B8A",
+        "#64748B"
+      ],
+      "diverging_zero_white": [
+        "#1B4366",
+        "#4E81A8",
+        "#B7D0E1",
+        "#FFFFFF",
+        "#EAB9A8",
+        "#C85A3B",
+        "#7F2513"
+      ]
+    },
+    "tpami_iclr_editorial": {
+      "description": "Calibrated to IEEE TPAMI & ICLR (N=380): editorial cobalt + muted coral + pine teal + warm ochre + graphite.",
+      "hero_primary": "#255C99",
+      "hero_accent": "#D1495B",
+      "series": [
+        "#255C99",
+        "#D1495B",
+        "#3E8989",
+        "#D49A3A",
+        "#6B5B95",
+        "#6B7280"
+      ],
+      "baseline_grays": [
+        "#64748B",
+        "#94A3B8",
+        "#CBD5E1"
+      ]
+    },
+    "ieee_chip_instrumentation": {
+      "description": "Calibrated to IEEE TIM / JSSC / TCAD / Microsystems (N=300): lowest chroma (C*=33.5), 69.6% neutral structural ink.",
+      "hero_primary": "#24527A",
+      "hero_accent": "#B8442A",
+      "series": [
+        "#24527A",
+        "#B8442A",
+        "#2E7D73",
+        "#B58334",
+        "#556270",
+        "#7D5A7C"
+      ],
+      "sequential_sweep_blue": [
+        "#122A44",
+        "#1F4E79",
+        "#3B77A8",
+        "#6EA0C8",
+        "#A5C7E2"
+      ],
+      "sequential_sweep_teal": [
+        "#133838",
+        "#215E5D",
+        "#398885",
+        "#6FB0AC",
+        "#AED4D1"
+      ]
+    }
+  }
+}

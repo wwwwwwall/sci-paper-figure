@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sci-paper-figure"
+version = "3.1.0"
+description = "Zero-AI-flavor publication-grade scientific paper figure composer, 3D Phong renderer, 61 canonical chip/ML modules & 11-gate empirical linter for Nature, Science, IEEE TPAMI, ICLR & ISSCC."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = [
+    "scientific-figures",
+    "academic-publishing",
+    "nature",
+    "ieee",
+    "iclr",
+    "svg",
+    "matplotlib",
+    "agent-skill",
+    "vlsi",
+    "deep-learning",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/wwwwwwall/sci-paper-figure"
+Repository = "https://github.com/wwwwwwall/sci-paper-figure"
+Issues = "https://github.com/wwwwwwall/sci-paper-figure/issues"
+
+[project.scripts]
+sci-fig-lint = "scripts.figure_linter:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
