@@ -792,11 +792,14 @@ def mod_silicon_qd_mos_stack(theme: str = "steel") -> tuple[float, float, str]:
 def mod_multiagent_comm_graph(theme: str = "teal", sparse: bool = True) -> tuple[float, float, str]:
     """Canonical Multi-Agent V2V Collaborative Communication Graph with Sparse/Pruned Links & Packet Badges (PragComm idiom)."""
     c = _t(theme)
+    link_col = "#94A3B8" if sparse else c["accent"]
+    link_w = "1.0" if sparse else "2.2"
+    dash_attr = 'stroke-dasharray="2.5,2"' if sparse else ""
     parts = [
         f'<rect x="2" y="2" width="116" height="66" rx="3" fill="{c["pale"]}" stroke="{c["dark"]}" stroke-width="1.1"/>',
         # 3 Agent nodes (top hub + 2 bottom collaborators)
         f'<line x1="60" y1="18" x2="26" y2="48" stroke="{c["dark"]}" stroke-width="1.6"/>',
-        f'<line x1="60" y1="18" x2="94" y2="48" stroke="{"#94A3B8" if sparse else c["accent"]}" stroke-width="{"1.0" if sparse else "2.2"}" {"stroke-dasharray=\"2.5,2\"" if sparse else ""}/>',
+        f'<line x1="60" y1="18" x2="94" y2="48" stroke="{link_col}" stroke-width="{link_w}" {dash_attr}/>',
         f'<line x1="26" y1="48" x2="94" y2="48" stroke="{c["mid"]}" stroke-width="1.4"/>',
         # Nodes
         f'<circle cx="60" cy="18" r="8.5" fill="{c["dark"]}"/>',
